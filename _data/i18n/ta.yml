@@ -12,12 +12,16 @@ site:
     மொபைல் மற்றும் உலாவியில் இயக்குங்கள் — மீண்டும் எழுதாமல்.
 
 ui:
+  more: மேலும்
+  copy: நகலெடு
+  copied: நகலெடுக்கப்பட்டது
+  on_this_page: இந்தப் பக்கத்தில்
   home: முகப்பு
   back_home: முகப்பு
   back_blog: வலைப்பதிவு
   blog: வலைப்பதிவு
   read_post: பதிவைப் படிக்கவும்
-  github: github
+  github: GitHub
   menu: பட்டி
   nuget: NuGet
   license: MIT உரிமம்
@@ -58,14 +62,18 @@ nav_links:
     url: /cross-platform-winforms/
   - label: தொடங்குதல்
     url: /getting-started/
+    primary: true
   - label: இடம்பெயர்த்தல்
     url: /migration/
+    primary: true
   - label: பயிற்சி
     url: /training/
   - label: மாதிரிகள்
     url: /samples/
+    primary: true
   - label: பின்தளங்கள்
     url: /backends/
+    primary: true
   - label: தானியக்கம் & சோதனை
     url: /automation/
   - label: நேட்டிவ் இடைச்செயல்
@@ -74,6 +82,7 @@ nav_links:
     url: /faq/
   - label: வலைப்பதிவு
     url: /blog/
+    primary: true
 
 footer_links:
   - heading: தொடக்கம்
@@ -113,3 +122,39 @@ footer_links:
         url: /blog/
       - label: RSS ஊட்டம்
         url: /feed.xml
+
+home:
+  hero_alt: "Majorsilence.Forms கொண்டு உருவாக்கிய dashboard: KPI tiles, funnel, treemap, radial gauge மற்றும் bar chart."
+  hero_caption: "Framework தானே வரைந்த உண்மையான படிவம் — மூலம்:"
+  charts_eyebrow: "charts மற்றும் dashboards"
+  charts_title: "Charts உள்ளேயே உள்ளன, பின்னர் ஒட்டப்பட்டவை அல்ல."
+  charts_lede: "Majorsilence.Forms.Charting ஒரு சாதாரண கட்டுப்பாடு (control): dock செய்யுங்கள், theme அமையுங்கள், தரவுடன் bind செய்யுங்கள்; அது எல்லா backend-இலும் இயங்கும் — column, pie charts முதல் heatmaps, candlesticks, gauges, KPI tiles வரை."
+  charts_docs: "Charting வழிகாட்டி"
+  themes_eyebrow: "தீம்கள்"
+  themes_title: "CSS மூலம் முழுப் பயன்பாட்டின் தோற்றத்தையும் மாற்றுங்கள்."
+  themes_lede: "ஒரே stylesheet எல்லா நிறங்களையும் எழுத்துருக்களையும் அமைத்து, controls-ஐ வகை மற்றும் நிலை வாரியாக வடிவமைக்கிறது. இவை Theme Studio-வில் உள்ள நான்கு தீம்கள்; அங்கே CSS-ஐத் தட்டச்சு செய்யும்போதே மாற்றம் தெரியும்."
+  apps_lede: "Repository-இல் உள்ள மாதிரிப் பயன்பாடுகளின் screenshots. பெரிதாக்க எந்தப் படத்தையும் தேர்ந்தெடுங்கள்."
+  cta_title: "உங்கள் WinForms பயன்பாட்டையும் உடன் கொண்டுவாருங்கள்."
+  cta_body: "Package-ஐச் சேருங்கள், அல்லது ஏற்கனவே உள்ள project-இல் migration கருவியை இயக்கி diff-ஐச் சரிபாருங்கள்."
+  cta_start: "தொடங்குங்கள்"
+  chart_tabs:
+    - shot: categories
+      label: "வகைகள்"
+      caption: "Column, spline, doughnut மற்றும் stacked சதவீத charts."
+    - shot: numbers
+      label: "தேதிகள், எண்கள்"
+      caption: "Stacked areas, இரண்டாவது value axis, bubbles மற்றும் logarithmic அளவுகோல்."
+    - shot: ranges
+      label: "வரம்புகள், இலக்குகள்"
+      caption: "Range area, waterfall, dumbbell மற்றும் bullet charts."
+    - shot: spread
+      label: "பரவல், விலைகள்"
+      caption: "Histograms, box plots, heatmap மற்றும் candlesticks."
+    - shot: live
+      label: "Radar, நேரடி"
+      caption: "Radar, polar charts, 1,00,000 points, நேரடியாகப் புதுப்பிக்கப்படும் தரவு."
+  chart_points:
+    - "Lists, DataTable, BindingSource உடன் data binding"
+    - "Tooltips, zoom, தேர்வு மற்றும் drill-down"
+    - "Keyboard மற்றும் screen reader ஆதரவு"
+    - "PNG அல்லது PDF ஆக export, மற்றும் அச்சிடுதல்"

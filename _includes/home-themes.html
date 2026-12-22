@@ -1,0 +1,16 @@
+<section class="msf-section" id="theming">
+  <div class="msf-section__inner">
+    <div class="msf-section__eyebrow">{{ t.home.themes_eyebrow }}</div>
+    <h2 class="msf-section__title">{{ t.home.themes_title }}</h2>
+    <p class="msf-section__lede">{{ t.home.themes_lede }}</p>
+    <div class="msf-gallery">
+      {% assign themes = "light,ocean,dark,graphite" | split: "," %}
+      {% for name in themes %}
+      <figure>
+        <div class="msf-shot" data-zoom><img src="{{ '/assets/img/shots/theme-' | append: name | append: '.webp' | relative_url }}" alt="Theme Studio: {{ name }}.css" width="2560" height="1720" loading="lazy"></div>
+        <figcaption><code class="msf-inline-code">{{ name }}.css</code></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>

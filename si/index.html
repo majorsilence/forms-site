@@ -34,9 +34,7 @@ changefreq: weekly
       ධාවනය කරන්න. <a href="https://avaloniaui.net" target="_blank" rel="noopener">Avalonia</a> සතු
       Android, iOS සහ Browser ඉලක්ක හරහා හෝ
       <a href="https://platform.uno" target="_blank" rel="noopener">Uno Platform</a> හරහා ජංගම සහ වෙබ්
-      ද ළඟා විය හැක. ධාරක (host) backend හතක් එකම පාලක ආකෘතියක් බෙදා ගනී — Linux මත GTK 4 කවුළුවක්,
-      ටර්මිනලයක්, සහ Windows යෙදුමකට වරකට එක් පාලකයක් බැගින් සංක්‍රමණය වීමට ඉඩ දෙන WinForms සහ WPF
-      පාලම් ද ඇතුළුව.
+      ද ළඟා විය හැක.
     </p>
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary msf-btn--lg" href="{{ '/si/getting-started/' | relative_url }}">ආරම්භ කරන්න</a>
@@ -52,6 +50,7 @@ changefreq: weekly
       <span class="msf-chip msf-chip--neutral">SkiaSharp</span>
       <span class="msf-chip msf-chip--neutral">.NET 10</span>
     </div>
+    {% include home-hero-shot.html %}
   </div>
 </section>
 
@@ -75,6 +74,8 @@ changefreq: weekly
     </div>
   </div>
 </div>
+
+{% include home-charts.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
@@ -135,27 +136,34 @@ changefreq: weekly
       <code class="msf-inline-code">netstandard2.0</code> බහු-ඉලක්ක කරයි; WinForms සහ WPF backend
       <code class="msf-inline-code">net48</code> එක් කරන බැවින් .NET Framework 4.8 යෙදුමකට ද එය ධාරණය
       කළ හැක.
+      ධාරක (host) backend හතක් එකම පාලක ආකෘතියක් බෙදා ගනී — Linux මත GTK 4 කවුළුවක්,
+      ටර්මිනලයක්, සහ Windows යෙදුමකට වරකට එක් පාලකයක් බැගින් සංක්‍රමණය වීමට ඉඩ දෙන WinForms සහ WPF
+      පාලම් ද ඇතුළුව.
     </p>
-    <div class="msf-diagram">        Your app  (Forms, controls, Designer files — the WinForms model you know)
-            │
-       Majorsilence.Forms  (controls + WinForms-compatible API, drawn with SkiaSharp)
-            │
-   Swappable host backend
-   ├─ Avalonia   → Windows · macOS · Linux  (default)  · also Android · iOS · Browser
-   ├─ Uno         → desktop · iOS · Android · WebAssembly
-   ├─ GTK 4       → Linux-first real GTK window (gir.core), also Windows/macOS with the GTK runtime
-   ├─ Terminal    → the form fills a terminal: Kitty graphics, Sixel, or Unicode block elements
-   ├─ WinForms    → Windows-only migration bridge: embed in an existing WinForms app, port in steps
-   ├─ WPF         → Windows-only migration bridge, same shape, for WPF apps
-   └─ Headless    → offscreen rendering for tests / CI</div>
+    <div class="msf-arch">
+      <div class="msf-arch__layer"><strong>Your app</strong><span>Forms, controls, Designer files — the WinForms model you know</span></div>
+      <div class="msf-arch__layer msf-arch__layer--core"><strong>Majorsilence.Forms</strong><span>controls + WinForms-compatible API, drawn with SkiaSharp</span></div>
+      <div class="msf-arch__label">Swappable host backend</div>
+      <ul class="msf-arch__backends">
+        <li><strong>Avalonia</strong><span>Windows · macOS · Linux  (default)  · also Android · iOS · Browser</span></li>
+        <li><strong>Uno</strong><span>desktop · iOS · Android · WebAssembly</span></li>
+        <li><strong>GTK 4</strong><span>Linux-first real GTK window (gir.core), also Windows/macOS with the GTK runtime</span></li>
+        <li><strong>Terminal</strong><span>the form fills a terminal: Kitty graphics, Sixel, or Unicode block elements</span></li>
+        <li><strong>WinForms</strong><span>Windows-only migration bridge: embed in an existing WinForms app, port in steps</span></li>
+        <li><strong>WPF</strong><span>Windows-only migration bridge, same shape, for WPF apps</span></li>
+        <li><strong>Headless</strong><span>offscreen rendering for tests / CI</span></li>
+      </ul>
+    </div>
   </div>
 </section>
+
+{% include home-themes.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
     <div class="msf-section__eyebrow">පෝරමයක් ඔබ බලාපොරොත්තු වන ආකාරයටම පෙනේ</div>
     <h2 class="msf-section__title">Program.cs, වෙනසක් නැත.</h2>
-    <div class="msf-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+    <div class="msf-grid msf-grid--code">
       <div class="msf-code-block">
         <div class="msf-code-block__header">
           <span>MainForm.cs</span>
@@ -191,6 +199,7 @@ public class MainForm : Form
       වන එම සම්පූර්ණ පාලක ගැලරියම, සජීවී CSS Theme Studio එකක්, ද්වි-දිශා WinForms interop, සහ ධාරක
       Avalonia, Uno, GTK 4 සහ WinForms යෙදුම් තුළ කාවැද්දූ Majorsilence.Forms.
     </p>
+    {% include home-apps.html %}
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary" href="{{ '/si/samples/' | relative_url }}">නිදසුන් බලන්න</a>
       <a class="msf-btn msf-btn--secondary" href="{{ '/si/backends/' | relative_url }}">වේදිකා backend</a>
@@ -251,3 +260,5 @@ public class MainForm : Form
     {% endfor %}
   </div>
 </section>
+
+{% include home-cta.html %}

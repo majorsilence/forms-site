@@ -1,0 +1,38 @@
+<section class="msf-section msf-section--alt" id="charts">
+  <div class="msf-section__inner">
+    <div class="msf-section__eyebrow">{{ t.home.charts_eyebrow }}</div>
+    <h2 class="msf-section__title">{{ t.home.charts_title }}</h2>
+    <p class="msf-section__lede">{{ t.home.charts_lede }}</p>
+    <div class="msf-tabs" data-tabs>
+      <div class="msf-tabs__list" role="tablist">
+        {% for tab in t.home.chart_tabs %}
+        <button type="button" class="msf-tabs__tab" role="tab" id="tab-{{ tab.shot }}" aria-controls="panel-{{ tab.shot }}">{{ tab.label }}</button>
+        {% endfor %}
+      </div>
+      {% for tab in t.home.chart_tabs %}
+      <figure class="msf-tabs__panel" role="tabpanel" id="panel-{{ tab.shot }}" aria-labelledby="tab-{{ tab.shot }}">
+        {% include shot.html name=tab.shot alt=tab.caption %}
+        <figcaption>{{ tab.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <div class="msf-split">
+      <div class="msf-code-block">
+        <div class="msf-code-block__header"><span>Visitors.cs</span><span class="msf-code-block__label">Majorsilence.Forms.Charting</span></div>
+<pre>var chart = new Chart { Dock = DockStyle.Fill, Title = "Visitors" };
+
+var series = chart.Series.Add ("2026", ChartSeriesType.Column);
+series.Points.Add ("Spring", 120);
+series.Points.Add ("Summer", 340);
+
+form.Controls.Add (chart);</pre>
+      </div>
+      <div>
+        <ul class="msf-checks">
+          {% for item in t.home.chart_points %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+        <a class="msf-btn msf-btn--secondary" href="{{ site.github_url }}/blob/main/docs/charting.md" target="_blank" rel="noopener">{{ t.home.charts_docs }} &#8599;</a>
+      </div>
+    </div>
+  </div>
+</section>

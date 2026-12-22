@@ -12,12 +12,16 @@ site:
     උපාංග සහ බ්‍රවුසරය මත ධාවනය කරන්න — නැවත ලිවීමකින් තොරව.
 
 ui:
+  more: තවත්
+  copy: Copy කරන්න
+  copied: Copy විය
+  on_this_page: මෙම පිටුවේ
   home: මුල් පිටුව
   back_home: මුල් පිටුව
   back_blog: බ්ලොග්
   blog: බ්ලොග්
   read_post: ලිපිය කියවන්න
-  github: github
+  github: GitHub
   menu: මෙනුව
   nuget: NuGet
   license: MIT බලපත්‍රය
@@ -58,14 +62,18 @@ nav_links:
     url: /cross-platform-winforms/
   - label: ආරම්භ කිරීම
     url: /getting-started/
+    primary: true
   - label: සංක්‍රමණය
     url: /migration/
+    primary: true
   - label: පුහුණුව
     url: /training/
   - label: නිදසුන්
     url: /samples/
+    primary: true
   - label: backend
     url: /backends/
+    primary: true
   - label: ස්වයංක්‍රීයකරණය සහ පරීක්ෂණ
     url: /automation/
   - label: ස්වදේශීය interop
@@ -74,6 +82,7 @@ nav_links:
     url: /faq/
   - label: බ්ලොග්
     url: /blog/
+    primary: true
 
 footer_links:
   - heading: ආරම්භය
@@ -113,3 +122,39 @@ footer_links:
         url: /blog/
       - label: RSS සංග්‍රහය
         url: /feed.xml
+
+home:
+  hero_alt: "Majorsilence.Forms වලින් හැදූ dashboard එකක්: KPI tiles, funnel එකක්, treemap එකක්, radial gauge එකක් සහ bar chart එකක්."
+  hero_caption: "Framework එකම render කළ සැබෑ form එකක් — ගත්තේ"
+  charts_eyebrow: "charts සහ dashboards"
+  charts_title: "Charts අමතරව එකතු කළ දෙයක් නොව, ඇතුළතම ඇත."
+  charts_lede: "Majorsilence.Forms.Charting සාමාන්‍ය control එකකි: dock කරන්න, theme කරන්න, data වලට bind කරන්න, එය සෑම backend එකකම වැඩ කරයි — column සහ pie charts සිට heatmaps, candlesticks, gauges සහ KPI tiles දක්වා."
+  charts_docs: "Charting මාර්ගෝපදේශය"
+  themes_eyebrow: "themes"
+  themes_title: "CSS මගින් මුළු app එකේම පෙනුම වෙනස් කරන්න."
+  themes_lede: "එක stylesheet එකකින් සියලු වර්ණ සහ fonts සකසා, controls ඒවායේ වර්ගය සහ තත්ත්වය අනුව හැඩගැන්විය හැක. මේ Theme Studio හි themes හතරකි; එහිදී ඔබ CSS ටයිප් කරන විටම වෙනස පෙනේ."
+  apps_lede: "Repository එකේ sample apps වල screenshots. විශාල කර බැලීමට ඕනෑම රූපයක් තෝරන්න."
+  cta_title: "ඔබේ WinForms app එකත් රැගෙන එන්න."
+  cta_body: "Package එක එක් කරන්න, නැතහොත් දැනට ඇති project එකක් මත migration tool එක ධාවනය කර diff එක පරීක්ෂා කරන්න."
+  cta_start: "ආරම්භ කරන්න"
+  chart_tabs:
+    - shot: categories
+      label: "Categories"
+      caption: "Column, spline, doughnut සහ stacked ප්‍රතිශත charts."
+    - shot: numbers
+      label: "දිනයන් සහ සංඛ්‍යා"
+      caption: "Stacked areas, දෙවන value axis එකක්, bubbles සහ logarithmic පරිමාණය."
+    - shot: ranges
+      label: "පරාස සහ ඉලක්ක"
+      caption: "Range area, waterfall, dumbbell සහ bullet charts."
+    - shot: spread
+      label: "ව්‍යාප්තිය සහ මිල"
+      caption: "Histograms, box plots, heatmap එකක් සහ candlesticks."
+    - shot: live
+      label: "Radar සහ live"
+      caption: "Radar සහ polar charts, points 100,000ක්, සහ සජීවීව යාවත්කාලීන වන data."
+  chart_points:
+    - "Lists, DataTable සහ BindingSource වලට data binding"
+    - "Tooltips, zoom, තේරීම සහ drill-down"
+    - "Keyboard සහ screen reader සහාය"
+    - "PNG හෝ PDF ලෙස export කිරීම සහ print කිරීම"

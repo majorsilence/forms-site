@@ -12,12 +12,16 @@ site:
     移动端和浏览器上——无需重写。
 
 ui:
+  more: 更多
+  copy: 复制
+  copied: 已复制
+  on_this_page: 本页内容
   home: 首页
   back_home: 首页
   back_blog: 博客
   blog: 博客
   read_post: 阅读全文
-  github: github
+  github: GitHub
   menu: 菜单
   nuget: NuGet
   license: MIT 许可证
@@ -58,14 +62,18 @@ nav_links:
     url: /cross-platform-winforms/
   - label: 快速上手
     url: /getting-started/
+    primary: true
   - label: 迁移
     url: /migration/
+    primary: true
   - label: 培训
     url: /training/
   - label: 示例
     url: /samples/
+    primary: true
   - label: 后端
     url: /backends/
+    primary: true
   - label: 自动化与测试
     url: /automation/
   - label: 原生互操作
@@ -74,6 +82,7 @@ nav_links:
     url: /faq/
   - label: 博客
     url: /blog/
+    primary: true
 
 footer_links:
   - heading: 开始
@@ -113,3 +122,39 @@ footer_links:
         url: /blog/
       - label: RSS 订阅
         url: /feed.xml
+
+home:
+  hero_alt: "用 Majorsilence.Forms 构建的仪表板：指标卡、漏斗图、矩形树图、仪表盘和条形图。"
+  hero_caption: "这是由框架本身渲染的真实窗体，出自"
+  charts_eyebrow: "图表与仪表板"
+  charts_title: "图表是内置的，不是外挂的。"
+  charts_lede: "Majorsilence.Forms.Charting 就是一个普通控件：停靠、套用主题、绑定数据，在每个后端上都能运行——从柱形图、饼图到热力图、K 线图、仪表盘和指标卡。"
+  charts_docs: "图表指南"
+  themes_eyebrow: "主题"
+  themes_title: "用 CSS 为整个应用换装。"
+  themes_lede: "一张样式表即可设定所有颜色和字体，并按控件类型和状态设置样式。下面是 Theme Studio 中的四个主题；在那里编辑 CSS，效果随输入即时呈现。"
+  apps_lede: "仓库中示例应用的截图。点选任一图片可放大查看。"
+  cta_title: "带上你的 WinForms 应用一起走。"
+  cta_body: "添加软件包，或用迁移工具处理现有项目并审阅 diff。"
+  cta_start: "快速上手"
+  chart_tabs:
+    - shot: categories
+      label: "分类"
+      caption: "柱形图、样条图、环形图和百分比堆积图。"
+    - shot: numbers
+      label: "日期与数值"
+      caption: "堆积面积图、次坐标轴、气泡图和对数刻度。"
+    - shot: ranges
+      label: "区间与目标"
+      caption: "区间面积图、瀑布图、哑铃图和子弹图。"
+    - shot: spread
+      label: "分布与价格"
+      caption: "直方图、箱线图、热力图和 K 线图。"
+    - shot: live
+      label: "雷达与实时"
+      caption: "雷达图和极坐标图、10 万个数据点，以及实时更新的数据。"
+  chart_points:
+    - "绑定到列表、DataTable 和 BindingSource"
+    - "提示信息、缩放、选择和下钻"
+    - "支持键盘和屏幕阅读器"
+    - "导出 PNG 或 PDF，以及打印"

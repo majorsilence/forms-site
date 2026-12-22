@@ -35,6 +35,9 @@
 {%- endcapture -%}
 {%- comment -%} A switcher with one entry is noise: render it only when this page exists in at least two languages. {%- endcomment -%}
 {%- if switch_count > 1 %}
-<div class="msf-lang-switch" role="group" aria-label="{{ t.ui.language }}">{{ switch_options }}
-</div>
+<details class="msf-menu msf-lang-switch">
+  <summary aria-label="{{ t.ui.language }}: {{ language.name }}">{% include icon.html name="globe" %}<span>{{ language.name }}</span></summary>
+  <div class="msf-menu__panel">{{ switch_options }}
+  </div>
+</details>
 {%- endif -%}

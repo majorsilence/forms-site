@@ -13,12 +13,16 @@ site:
     mobile and the browser — without a rewrite.
 
 ui:
+  more: More
+  copy: Copy
+  copied: Copied
+  on_this_page: On this page
   home: Home
   back_home: home
   back_blog: blog
   blog: Blog
   read_post: Read post
-  github: github
+  github: GitHub
   menu: Menu
   nuget: NuGet
   license: MIT license
@@ -60,22 +64,27 @@ nav_links:
     url: /cross-platform-winforms/
   - label: getting started
     url: /getting-started/
+    primary: true
   - label: migrate
     url: /migration/
+    primary: true
   - label: training
     url: /training/
   - label: samples
     url: /samples/
+    primary: true
   - label: backends
     url: /backends/
+    primary: true
   - label: automation & testing
     url: /automation/
   - label: native interop
     url: /native-interop/
-  - label: faq
+  - label: FAQ
     url: /faq/
   - label: blog
     url: /blog/
+    primary: true
 
 # The footer sitemap. Beyond being useful navigation, this is the site's internal-linking
 # backbone: every page links to every other with descriptive anchor text, which is how the
@@ -118,3 +127,39 @@ footer_links:
         url: /blog/
       - label: RSS feed
         url: /feed.xml
+
+home:
+  hero_alt: "A dashboard built with Majorsilence.Forms: KPI tiles, a funnel, a treemap, a radial gauge and a bar chart."
+  hero_caption: "A real form, rendered by the framework itself — from"
+  charts_eyebrow: "charts and dashboards"
+  charts_title: "Charts built in, not bolted on."
+  charts_lede: "Majorsilence.Forms.Charting is an ordinary control: dock it, theme it, bind it to data, and it works on every backend — from column and pie charts to heatmaps, candlesticks, gauges and KPI tiles."
+  charts_docs: "Charting guide"
+  themes_eyebrow: "theming"
+  themes_title: "Restyle the whole app with CSS."
+  themes_lede: "One stylesheet sets every color and font, and styles controls by type and state. These are four of the themes in Theme Studio, where you edit the CSS and see it applied as you type."
+  apps_lede: "Screenshots of the sample apps in the repository. Select any image to enlarge it."
+  cta_title: "Bring your WinForms app with you."
+  cta_body: "Add the package, or point the migration tool at an existing project and review the diff."
+  cta_start: "Get started"
+  chart_tabs:
+    - shot: categories
+      label: "Categories"
+      caption: "Column, spline, doughnut and stacked percentage charts."
+    - shot: numbers
+      label: "Dates and numbers"
+      caption: "Stacked areas, a second value axis, bubbles and a logarithmic scale."
+    - shot: ranges
+      label: "Ranges and targets"
+      caption: "Range areas, waterfall, dumbbell and bullet charts."
+    - shot: spread
+      label: "Spread and prices"
+      caption: "Histograms, box plots, a heatmap and candlesticks."
+    - shot: live
+      label: "Radar and live"
+      caption: "Radar and polar charts, 100,000 points, and data that updates live."
+  chart_points:
+    - "Data binding to lists, DataTable and BindingSource"
+    - "Tooltips, zoom, selection and drill-down"
+    - "Keyboard and screen reader support"
+    - "Export to PNG or PDF, and print"

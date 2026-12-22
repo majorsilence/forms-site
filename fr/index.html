@@ -34,9 +34,7 @@ changefreq: weekly
       une seule compilation, avec le mobile et le web à portée de main grâce aux cibles
       Android, iOS et Browser propres à
       <a href="https://avaloniaui.net" target="_blank" rel="noopener">Avalonia</a> ou grâce à
-      <a href="https://platform.uno" target="_blank" rel="noopener">Uno Platform</a>. Sept backends
-      hôtes partagent un même modèle de contrôles — dont une fenêtre GTK 4 sous Linux, un terminal, et
-      des passerelles WinForms et WPF qui permettent à une application Windows de migrer un contrôle à la fois.
+      <a href="https://platform.uno" target="_blank" rel="noopener">Uno Platform</a>.
     </p>
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary msf-btn--lg" href="{{ '/fr/getting-started/' | relative_url }}">Commencer</a>
@@ -52,6 +50,7 @@ changefreq: weekly
       <span class="msf-chip msf-chip--neutral">SkiaSharp</span>
       <span class="msf-chip msf-chip--neutral">.NET 10</span>
     </div>
+    {% include home-hero-shot.html %}
   </div>
 </section>
 
@@ -75,6 +74,8 @@ changefreq: weekly
     </div>
   </div>
 </div>
+
+{% include home-charts.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
@@ -136,27 +137,34 @@ changefreq: weekly
       <code class="msf-inline-code">net10.0</code> et <code class="msf-inline-code">netstandard2.0</code> ;
       les backends WinForms et WPF ajoutent <code class="msf-inline-code">net48</code> pour qu'une application
       .NET Framework 4.8 puisse aussi l'héberger.
+      Sept backends
+      hôtes partagent un même modèle de contrôles — dont une fenêtre GTK 4 sous Linux, un terminal, et
+      des passerelles WinForms et WPF qui permettent à une application Windows de migrer un contrôle à la fois.
     </p>
-    <div class="msf-diagram">        Votre application  (Forms, contrôles, fichiers Designer — le modèle WinForms que vous connaissez)
-            │
-       Majorsilence.Forms  (contrôles + API compatible WinForms, dessinés avec SkiaSharp)
-            │
-   Backend hôte interchangeable
-   ├─ Avalonia   → Windows · macOS · Linux  (défaut)  · aussi Android · iOS · Browser
-   ├─ Uno         → bureau · iOS · Android · WebAssembly
-   ├─ GTK 4       → vraie fenêtre GTK, Linux d'abord (gir.core), aussi Windows/macOS avec le runtime GTK
-   ├─ Terminal    → le formulaire remplit un terminal : graphiques Kitty, Sixel ou blocs Unicode
-   ├─ WinForms    → passerelle de migration Windows : s'intègre à une app WinForms existante, portage par étapes
-   ├─ WPF         → passerelle de migration Windows, même forme, pour les apps WPF
-   └─ Headless    → rendu hors écran pour les tests / la CI</div>
+    <div class="msf-arch">
+      <div class="msf-arch__layer"><strong>Votre application</strong><span>Forms, contrôles, fichiers Designer — le modèle WinForms que vous connaissez</span></div>
+      <div class="msf-arch__layer msf-arch__layer--core"><strong>Majorsilence.Forms</strong><span>contrôles + API compatible WinForms, dessinés avec SkiaSharp</span></div>
+      <div class="msf-arch__label">Backend hôte interchangeable</div>
+      <ul class="msf-arch__backends">
+        <li><strong>Avalonia</strong><span>Windows · macOS · Linux  (défaut)  · aussi Android · iOS · Browser</span></li>
+        <li><strong>Uno</strong><span>bureau · iOS · Android · WebAssembly</span></li>
+        <li><strong>GTK 4</strong><span>vraie fenêtre GTK, Linux d'abord (gir.core), aussi Windows/macOS avec le runtime GTK</span></li>
+        <li><strong>Terminal</strong><span>le formulaire remplit un terminal : graphiques Kitty, Sixel ou blocs Unicode</span></li>
+        <li><strong>WinForms</strong><span>passerelle de migration Windows : s'intègre à une app WinForms existante, portage par étapes</span></li>
+        <li><strong>WPF</strong><span>passerelle de migration Windows, même forme, pour les apps WPF</span></li>
+        <li><strong>Headless</strong><span>rendu hors écran pour les tests / la CI</span></li>
+      </ul>
+    </div>
   </div>
 </section>
+
+{% include home-themes.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
     <div class="msf-section__eyebrow">un formulaire ressemble exactement à ce que vous attendez</div>
     <h2 class="msf-section__title">Program.cs, inchangé.</h2>
-    <div class="msf-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+    <div class="msf-grid msf-grid--code">
       <div class="msf-code-block">
         <div class="msf-code-block__header">
           <span>MainForm.cs</span>
@@ -193,6 +201,7 @@ public class MainForm : Form
       une interopérabilité WinForms bidirectionnelle, et Majorsilence.Forms intégré dans des applications
       hôtes Avalonia, Uno, GTK 4 et WinForms.
     </p>
+    {% include home-apps.html %}
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary" href="{{ '/fr/samples/' | relative_url }}">Parcourir les exemples</a>
       <a class="msf-btn msf-btn--secondary" href="{{ '/fr/backends/' | relative_url }}">Backends de plateforme</a>
@@ -253,3 +262,5 @@ public class MainForm : Form
     {% endfor %}
   </div>
 </section>
+
+{% include home-cta.html %}

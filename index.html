@@ -33,9 +33,7 @@ changefreq: weekly
       one build — Linux and macOS are first-class, and Android, iOS and WebAssembly support is
       growing every release through
       <a href="https://avaloniaui.net" target="_blank" rel="noopener">Avalonia</a> and
-      <a href="https://platform.uno" target="_blank" rel="noopener">Uno Platform</a>. Seven host
-      backends share one control model — including a GTK 4 window on Linux, a terminal, and
-      WinForms and WPF bridges that let a Windows app migrate one control at a time.
+      <a href="https://platform.uno" target="_blank" rel="noopener">Uno Platform</a>.
     </p>
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary msf-btn--lg" href="{{ '/getting-started/' | relative_url }}">Get started</a>
@@ -51,6 +49,7 @@ changefreq: weekly
       <span class="msf-chip msf-chip--neutral">SkiaSharp</span>
       <span class="msf-chip msf-chip--neutral">.NET 10</span>
     </div>
+    {% include home-hero-shot.html %}
   </div>
 </section>
 
@@ -74,6 +73,8 @@ changefreq: weekly
     </div>
   </div>
 </div>
+
+{% include home-charts.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
@@ -131,12 +132,12 @@ changefreq: weekly
       <a href="{{ site.github_url }}/blob/main/COMPATIBILITY_MATRIX.md" target="_blank" rel="noopener">compatibility matrix</a>.
     </p>
     <div class="msf-grid">
-      <div class="msf-card"><h3 class="msf-card__title">Linux &mdash; supported</h3><p class="msf-card__body">Avalonia on X11 or Wayland, or a real GTK 4 window, with a WebKitGTK <code class="msf-inline-code">WebBrowser</code>. Exercised in CI on every change. <a href="{{ '/winforms-on-linux/' | relative_url }}">Linux guide</a>.</p></div>
-      <div class="msf-card"><h3 class="msf-card__title">macOS &mdash; supported</h3><p class="msf-card__body">Native <code class="msf-inline-code">NSWindow</code> on Apple Silicon and Intel, Retina rendering, trackpad gestures, <code class="msf-inline-code">WKWebView</code> and Keychain. <a href="{{ '/winforms-on-macos/' | relative_url }}">macOS guide</a>.</p></div>
-      <div class="msf-card"><h3 class="msf-card__title">Windows &mdash; supported</h3><p class="msf-card__body">Run on Avalonia or Uno, or adopt it one control at a time inside an existing WinForms or WPF app, including .NET Framework 4.8.</p></div>
-      <div class="msf-card"><h3 class="msf-card__title">WebAssembly &mdash; working</h3><p class="msf-card__body">The whole control gallery runs <a href="{{ '/gallery/' | relative_url }}">live in your browser</a>, with async dialogs and an ARIA mirror for screen readers.</p></div>
-      <div class="msf-card"><h3 class="msf-card__title">Android &mdash; growing</h3><p class="msf-card__body">Boots, taps, scaling, touch scrolling and the soft keyboard are confirmed on a device. Rotation and full control coverage are still being exercised.</p></div>
-      <div class="msf-card"><h3 class="msf-card__title">iOS &mdash; early</h3><p class="msf-card__body">Compiles and launches in a CI simulator smoke check; not yet run interactively on a device. Expect a shakeout.</p></div>
+      <div class="msf-card"><h3 class="msf-card__title msf-card__title--status">Linux <span class="msf-badge msf-badge--ok">supported</span></h3><p class="msf-card__body">Avalonia on X11 or Wayland, or a real GTK 4 window, with a WebKitGTK <code class="msf-inline-code">WebBrowser</code>. Exercised in CI on every change. <a href="{{ '/winforms-on-linux/' | relative_url }}">Linux guide</a>.</p></div>
+      <div class="msf-card"><h3 class="msf-card__title msf-card__title--status">macOS <span class="msf-badge msf-badge--ok">supported</span></h3><p class="msf-card__body">Native <code class="msf-inline-code">NSWindow</code> on Apple Silicon and Intel, Retina rendering, trackpad gestures, <code class="msf-inline-code">WKWebView</code> and Keychain. <a href="{{ '/winforms-on-macos/' | relative_url }}">macOS guide</a>.</p></div>
+      <div class="msf-card"><h3 class="msf-card__title msf-card__title--status">Windows <span class="msf-badge msf-badge--ok">supported</span></h3><p class="msf-card__body">Run on Avalonia or Uno, or adopt it one control at a time inside an existing WinForms or WPF app, including .NET Framework 4.8.</p></div>
+      <div class="msf-card"><h3 class="msf-card__title msf-card__title--status">WebAssembly <span class="msf-badge msf-badge--ok">working</span></h3><p class="msf-card__body">The whole control gallery runs <a href="{{ '/gallery/' | relative_url }}">live in your browser</a>, with async dialogs and an ARIA mirror for screen readers.</p></div>
+      <div class="msf-card"><h3 class="msf-card__title msf-card__title--status">Android <span class="msf-badge msf-badge--wip">growing</span></h3><p class="msf-card__body">Boots, taps, scaling, touch scrolling and the soft keyboard are confirmed on a device. Rotation and full control coverage are still being exercised.</p></div>
+      <div class="msf-card"><h3 class="msf-card__title msf-card__title--status">iOS <span class="msf-badge msf-badge--wip">early</span></h3><p class="msf-card__body">Compiles and launches in a CI simulator smoke check; not yet run interactively on a device. Expect a shakeout.</p></div>
     </div>
   </div>
 </section>
@@ -152,27 +153,34 @@ changefreq: weekly
       <code class="msf-inline-code">net10.0</code> and <code class="msf-inline-code">netstandard2.0</code>;
       the WinForms and WPF backends add <code class="msf-inline-code">net48</code> so a .NET Framework 4.8
       app can host it too.
+      Seven host
+      backends share one control model — including a GTK 4 window on Linux, a terminal, and
+      WinForms and WPF bridges that let a Windows app migrate one control at a time.
     </p>
-    <div class="msf-diagram">        Your app  (Forms, controls, Designer files — the WinForms model you know)
-            │
-       Majorsilence.Forms  (controls + WinForms-compatible API, drawn with SkiaSharp)
-            │
-   Swappable host backend
-   ├─ Avalonia   → Windows · macOS · Linux  (default)  · also Android · iOS · Browser
-   ├─ Uno         → desktop · iOS · Android · WebAssembly
-   ├─ GTK 4       → Linux-first real GTK window (gir.core), also Windows/macOS with the GTK runtime
-   ├─ Terminal    → the form fills a terminal: Kitty graphics, Sixel, or Unicode block elements
-   ├─ WinForms    → Windows-only migration bridge: embed in an existing WinForms app, port in steps
-   ├─ WPF         → Windows-only migration bridge, same shape, for WPF apps
-   └─ Headless    → offscreen rendering for tests / CI</div>
+    <div class="msf-arch">
+      <div class="msf-arch__layer"><strong>Your app</strong><span>Forms, controls, Designer files — the WinForms model you know</span></div>
+      <div class="msf-arch__layer msf-arch__layer--core"><strong>Majorsilence.Forms</strong><span>controls + WinForms-compatible API, drawn with SkiaSharp</span></div>
+      <div class="msf-arch__label">Swappable host backend</div>
+      <ul class="msf-arch__backends">
+        <li><strong>Avalonia</strong><span>Windows · macOS · Linux  (default)  · also Android · iOS · Browser</span></li>
+        <li><strong>Uno</strong><span>desktop · iOS · Android · WebAssembly</span></li>
+        <li><strong>GTK 4</strong><span>Linux-first real GTK window (gir.core), also Windows/macOS with the GTK runtime</span></li>
+        <li><strong>Terminal</strong><span>the form fills a terminal: Kitty graphics, Sixel, or Unicode block elements</span></li>
+        <li><strong>WinForms</strong><span>Windows-only migration bridge: embed in an existing WinForms app, port in steps</span></li>
+        <li><strong>WPF</strong><span>Windows-only migration bridge, same shape, for WPF apps</span></li>
+        <li><strong>Headless</strong><span>offscreen rendering for tests / CI</span></li>
+      </ul>
+    </div>
   </div>
 </section>
+
+{% include home-themes.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
     <div class="msf-section__eyebrow">a form looks exactly like you'd expect</div>
     <h2 class="msf-section__title">Program.cs, unchanged.</h2>
-    <div class="msf-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+    <div class="msf-grid msf-grid--code">
       <div class="msf-code-block">
         <div class="msf-code-block__header">
           <span>MainForm.cs</span>
@@ -208,6 +216,7 @@ public class MainForm : Form
       Android, iOS, WPF and in a terminal, a live CSS Theme Studio, bi-directional WinForms interop,
       and Majorsilence.Forms embedded inside host Avalonia, Uno, GTK 4 and WinForms apps.
     </p>
+    {% include home-apps.html %}
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary" href="{{ '/samples/' | relative_url }}">Browse samples</a>
       <a class="msf-btn msf-btn--secondary" href="{{ '/backends/' | relative_url }}">Platform backends</a>
@@ -268,3 +277,5 @@ public class MainForm : Form
     {% endfor %}
   </div>
 </section>
+
+{% include home-cta.html %}

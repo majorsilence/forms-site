@@ -52,3 +52,15 @@ switcher and hreflang tags. Remove it from the "Translations" section of `llms.t
    font stack in `assets/css/main.css`.
 5. Have a native speaker review it, set `enabled: true`, add it to the "Translations" section of
    `llms.txt`, and spot-check the switcher, hreflang tags, `sitemap.xml` and `/<code>/feed.xml`.
+
+## Screenshots (`assets/img/shots/`)
+
+Rendered by the framework's Headless backend (from Majorsilence.Forms commit `b53ab232`), then converted
+to WebP. In that repo, with `MF_HEADLESS_SCALE=2`:
+
+- `dashboard`, `categories`, `numbers`, `ranges`, `spread`, `live`: `dotnet run --project samples/Charts --
+  [--dark] --render-headless out.png --page N`, with N = 4, 1, 2, 3, 5 and 7. Each has a `-light` and `-dark` copy.
+- `theme-*`: `dotnet run --project samples/ThemeStudio -- --render-headless out.png samples/ThemeStudio/Themes/<name>.css`.
+
+The `home:` strings in the Sinhala and Tamil data files (screenshot sections, call to action) are new and
+need the same native-speaker review as the rest.

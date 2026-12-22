@@ -22,12 +22,13 @@
   {%- endif %}
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ prefix | append: '/feed.xml' | relative_url }}">
 </head>
-<body>
+<body data-copy-label="{{ t.ui.copy }}" data-copied-label="{{ t.ui.copied }}">
   {% include navbar.html %}
   <main>
     {{ content }}
   </main>
   {% include footer.html %}
+  <dialog class="msf-lightbox"><img alt=""></dialog>
   <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
 </body>
 </html>

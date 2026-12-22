@@ -34,8 +34,7 @@ changefreq: weekly
       Windows 上；移动端和 Web 也触手可及，可通过
       <a href="https://avaloniaui.net" target="_blank" rel="noopener">Avalonia</a> 自身的
       Android、iOS 和 Browser 目标，或者通过
-      <a href="https://platform.uno" target="_blank" rel="noopener">Uno Platform</a>。七个宿主后端共享同一个控件模型——包括
-      Linux 上的 GTK 4 窗口、终端，以及让 Windows 应用逐个控件迁移的 WinForms 与 WPF 桥接。
+      <a href="https://platform.uno" target="_blank" rel="noopener">Uno Platform</a>。
     </p>
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary msf-btn--lg" href="{{ '/zh/getting-started/' | relative_url }}">快速上手</a>
@@ -51,6 +50,7 @@ changefreq: weekly
       <span class="msf-chip msf-chip--neutral">SkiaSharp</span>
       <span class="msf-chip msf-chip--neutral">.NET 10</span>
     </div>
+    {% include home-hero-shot.html %}
   </div>
 </section>
 
@@ -74,6 +74,8 @@ changefreq: weekly
     </div>
   </div>
 </div>
+
+{% include home-charts.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
@@ -133,27 +135,33 @@ changefreq: weekly
       <code class="msf-inline-code">net10.0</code> 和 <code class="msf-inline-code">netstandard2.0</code>；
       WinForms 和 WPF 后端额外支持 <code class="msf-inline-code">net48</code>，因此 .NET Framework 4.8
       应用也能托管它。
+      七个宿主后端共享同一个控件模型——包括
+      Linux 上的 GTK 4 窗口、终端，以及让 Windows 应用逐个控件迁移的 WinForms 与 WPF 桥接。
     </p>
-    <div class="msf-diagram">        Your app  (Forms, controls, Designer files — the WinForms model you know)
-            │
-       Majorsilence.Forms  (controls + WinForms-compatible API, drawn with SkiaSharp)
-            │
-   Swappable host backend
-   ├─ Avalonia   → Windows · macOS · Linux  (default)  · also Android · iOS · Browser
-   ├─ Uno         → desktop · iOS · Android · WebAssembly
-   ├─ GTK 4       → Linux-first real GTK window (gir.core), also Windows/macOS with the GTK runtime
-   ├─ Terminal    → the form fills a terminal: Kitty graphics, Sixel, or Unicode block elements
-   ├─ WinForms    → Windows-only migration bridge: embed in an existing WinForms app, port in steps
-   ├─ WPF         → Windows-only migration bridge, same shape, for WPF apps
-   └─ Headless    → offscreen rendering for tests / CI</div>
+    <div class="msf-arch">
+      <div class="msf-arch__layer"><strong>Your app</strong><span>Forms, controls, Designer files — the WinForms model you know</span></div>
+      <div class="msf-arch__layer msf-arch__layer--core"><strong>Majorsilence.Forms</strong><span>controls + WinForms-compatible API, drawn with SkiaSharp</span></div>
+      <div class="msf-arch__label">Swappable host backend</div>
+      <ul class="msf-arch__backends">
+        <li><strong>Avalonia</strong><span>Windows · macOS · Linux  (default)  · also Android · iOS · Browser</span></li>
+        <li><strong>Uno</strong><span>desktop · iOS · Android · WebAssembly</span></li>
+        <li><strong>GTK 4</strong><span>Linux-first real GTK window (gir.core), also Windows/macOS with the GTK runtime</span></li>
+        <li><strong>Terminal</strong><span>the form fills a terminal: Kitty graphics, Sixel, or Unicode block elements</span></li>
+        <li><strong>WinForms</strong><span>Windows-only migration bridge: embed in an existing WinForms app, port in steps</span></li>
+        <li><strong>WPF</strong><span>Windows-only migration bridge, same shape, for WPF apps</span></li>
+        <li><strong>Headless</strong><span>offscreen rendering for tests / CI</span></li>
+      </ul>
+    </div>
   </div>
 </section>
+
+{% include home-themes.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
     <div class="msf-section__eyebrow">窗体看起来和你预期的一模一样</div>
     <h2 class="msf-section__title">Program.cs，原封不动。</h2>
-    <div class="msf-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+    <div class="msf-grid msf-grid--code">
       <div class="msf-code-block">
         <div class="msf-code-block__header">
           <span>MainForm.cs</span>
@@ -188,6 +196,7 @@ public class MainForm : Form
       分别运行在桌面、Uno、GTK 4、浏览器、Android、iOS、WPF 和终端中、一个实时的 CSS Theme Studio、
       双向的 WinForms 互操作，以及嵌入在宿主 Avalonia、Uno、GTK 4 和 WinForms 应用内部的 Majorsilence.Forms。
     </p>
+    {% include home-apps.html %}
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary" href="{{ '/zh/samples/' | relative_url }}">浏览示例</a>
       <a class="msf-btn msf-btn--secondary" href="{{ '/zh/backends/' | relative_url }}">平台后端</a>
@@ -247,3 +256,5 @@ public class MainForm : Form
     {% endfor %}
   </div>
 </section>
+
+{% include home-cta.html %}

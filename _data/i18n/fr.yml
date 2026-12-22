@@ -13,12 +13,16 @@ site:
     macOS, Linux, sur mobile et dans le navigateur — sans réécriture.
 
 ui:
+  more: Plus
+  copy: Copier
+  copied: Copié
+  on_this_page: Sur cette page
   home: Accueil
   back_home: accueil
   back_blog: blog
   blog: Blog
   read_post: Lire l'article
-  github: github
+  github: GitHub
   menu: Menu
   nuget: NuGet
   license: Licence MIT
@@ -59,22 +63,27 @@ nav_links:
     url: /cross-platform-winforms/
   - label: démarrer
     url: /getting-started/
+    primary: true
   - label: migrer
     url: /migration/
+    primary: true
   - label: formation
     url: /training/
   - label: exemples
     url: /samples/
+    primary: true
   - label: backends
     url: /backends/
+    primary: true
   - label: automatisation & tests
     url: /automation/
   - label: interop native
     url: /native-interop/
-  - label: faq
+  - label: FAQ
     url: /faq/
   - label: blog
     url: /blog/
+    primary: true
 
 footer_links:
   - heading: Démarrer
@@ -114,3 +123,39 @@ footer_links:
         url: /blog/
       - label: Flux RSS
         url: /feed.xml
+
+home:
+  hero_alt: "Un tableau de bord réalisé avec Majorsilence.Forms : tuiles d'indicateurs, entonnoir, treemap, jauge radiale et graphique à barres."
+  hero_caption: "Un vrai formulaire, rendu par le framework lui-même — tiré de"
+  charts_eyebrow: "graphiques et tableaux de bord"
+  charts_title: "Des graphiques intégrés, pas rapportés."
+  charts_lede: "Majorsilence.Forms.Charting est un contrôle comme les autres : ancrez-le, appliquez un thème, liez-le à des données, et il fonctionne sur tous les backends — des histogrammes et camemberts aux cartes de chaleur, chandeliers, jauges et tuiles d'indicateurs."
+  charts_docs: "Guide des graphiques"
+  themes_eyebrow: "thèmes"
+  themes_title: "Restylez toute l'application avec CSS."
+  themes_lede: "Une seule feuille de style définit toutes les couleurs et polices, et stylise les contrôles par type et par état. Voici quatre des thèmes de Theme Studio, où vous modifiez le CSS et le voyez appliqué à mesure que vous tapez."
+  apps_lede: "Captures des applications d'exemple du dépôt. Sélectionnez une image pour l'agrandir."
+  cta_title: "Emmenez votre application WinForms avec vous."
+  cta_body: "Ajoutez le paquet, ou lancez l'outil de migration sur un projet existant et relisez le diff."
+  cta_start: "Commencer"
+  chart_tabs:
+    - shot: categories
+      label: "Catégories"
+      caption: "Colonnes, spline, anneau et graphiques empilés en pourcentage."
+    - shot: numbers
+      label: "Dates et nombres"
+      caption: "Aires empilées, second axe de valeurs, bulles et échelle logarithmique."
+    - shot: ranges
+      label: "Plages et objectifs"
+      caption: "Aires de plage, cascade, haltères et graphiques à puces."
+    - shot: spread
+      label: "Dispersion et cours"
+      caption: "Histogrammes, boîtes à moustaches, carte de chaleur et chandeliers."
+    - shot: live
+      label: "Radar et temps réel"
+      caption: "Graphiques radar et polaires, 100 000 points et données mises à jour en direct."
+  chart_points:
+    - "Liaison de données : listes, DataTable et BindingSource"
+    - "Infobulles, zoom, sélection et exploration détaillée"
+    - "Prise en charge du clavier et des lecteurs d'écran"
+    - "Export en PNG ou PDF, et impression"

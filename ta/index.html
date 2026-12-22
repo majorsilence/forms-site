@@ -35,9 +35,7 @@ changefreq: weekly
       <a href="https://avaloniaui.net" target="_blank" rel="noopener">Avalonia</a>-வின் சொந்த
       Android, iOS மற்றும் Browser இலக்குகள் மூலமாகவோ
       <a href="https://platform.uno" target="_blank" rel="noopener">Uno Platform</a> மூலமாகவோ மொபைலும் இணையமும்
-      எட்டக்கூடிய தூரத்தில் உள்ளன. ஏழு ஹோஸ்ட் பின்தளங்கள் (host backends) ஒரே கட்டுப்பாட்டு மாதிரியைப்
-      பகிர்ந்துகொள்கின்றன — Linux-இல் GTK 4 சாளரம், ஒரு terminal, மேலும் Windows பயன்பாடு ஒன்றை ஒரு நேரத்தில்
-      ஒரு கட்டுப்பாடாக இடம்பெயர்த்த உதவும் WinForms மற்றும் WPF பாலங்கள் உட்பட.
+      எட்டக்கூடிய தூரத்தில் உள்ளன.
     </p>
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary msf-btn--lg" href="{{ '/ta/getting-started/' | relative_url }}">தொடங்குங்கள்</a>
@@ -53,6 +51,7 @@ changefreq: weekly
       <span class="msf-chip msf-chip--neutral">SkiaSharp</span>
       <span class="msf-chip msf-chip--neutral">.NET 10</span>
     </div>
+    {% include home-hero-shot.html %}
   </div>
 </section>
 
@@ -76,6 +75,8 @@ changefreq: weekly
     </div>
   </div>
 </div>
+
+{% include home-charts.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
@@ -137,27 +138,34 @@ changefreq: weekly
       <code class="msf-inline-code">netstandard2.0</code> ஆகியவற்றை multi-target செய்கிறது; .NET Framework 4.8
       பயன்பாடு ஒன்றும் இதை ஹோஸ்ட் செய்யும் வகையில் WinForms மற்றும் WPF பின்தளங்கள்
       <code class="msf-inline-code">net48</code>-ஐச் சேர்க்கின்றன.
+      ஏழு ஹோஸ்ட் பின்தளங்கள் (host backends) ஒரே கட்டுப்பாட்டு மாதிரியைப்
+      பகிர்ந்துகொள்கின்றன — Linux-இல் GTK 4 சாளரம், ஒரு terminal, மேலும் Windows பயன்பாடு ஒன்றை ஒரு நேரத்தில்
+      ஒரு கட்டுப்பாடாக இடம்பெயர்த்த உதவும் WinForms மற்றும் WPF பாலங்கள் உட்பட.
     </p>
-    <div class="msf-diagram">        உங்கள் பயன்பாடு  (Forms, கட்டுப்பாடுகள், Designer கோப்புகள் — உங்களுக்குத் தெரிந்த WinForms மாதிரி)
-            │
-       Majorsilence.Forms  (கட்டுப்பாடுகள் + WinForms-இணக்க API, SkiaSharp மூலம் வரையப்படுகிறது)
-            │
-   மாற்றக்கூடிய ஹோஸ்ட் பின்தளம்
-   ├─ Avalonia   → Windows · macOS · Linux  (இயல்புநிலை)  · மேலும் Android · iOS · Browser
-   ├─ Uno         → டெஸ்க்டாப் · iOS · Android · WebAssembly
-   ├─ GTK 4       → Linux-முதன்மை உண்மையான GTK சாளரம் (gir.core), GTK runtime உடன் Windows/macOS-இலும்
-   ├─ Terminal    → படிவம் terminal-ஐ நிரப்புகிறது: Kitty graphics, Sixel, அல்லது Unicode block elements
-   ├─ WinForms    → Windows-க்கு மட்டுமான இடம்பெயர்த்தல் பாலம்: ஏற்கனவே உள்ள WinForms பயன்பாட்டில் உட்பொதித்து, படிப்படியாக port செய்யுங்கள்
-   ├─ WPF         → Windows-க்கு மட்டுமான இடம்பெயர்த்தல் பாலம், அதே வடிவம், WPF பயன்பாடுகளுக்கு
-   └─ Headless    → சோதனைகள் / CI-க்கான திரைக்கு வெளியே வரைதல்</div>
+    <div class="msf-arch">
+      <div class="msf-arch__layer"><strong>உங்கள் பயன்பாடு</strong><span>Forms, கட்டுப்பாடுகள், Designer கோப்புகள் — உங்களுக்குத் தெரிந்த WinForms மாதிரி</span></div>
+      <div class="msf-arch__layer msf-arch__layer--core"><strong>Majorsilence.Forms</strong><span>கட்டுப்பாடுகள் + WinForms-இணக்க API, SkiaSharp மூலம் வரையப்படுகிறது</span></div>
+      <div class="msf-arch__label">மாற்றக்கூடிய ஹோஸ்ட் பின்தளம்</div>
+      <ul class="msf-arch__backends">
+        <li><strong>Avalonia</strong><span>Windows · macOS · Linux  (இயல்புநிலை)  · மேலும் Android · iOS · Browser</span></li>
+        <li><strong>Uno</strong><span>டெஸ்க்டாப் · iOS · Android · WebAssembly</span></li>
+        <li><strong>GTK 4</strong><span>Linux-முதன்மை உண்மையான GTK சாளரம் (gir.core), GTK runtime உடன் Windows/macOS-இலும்</span></li>
+        <li><strong>Terminal</strong><span>படிவம் terminal-ஐ நிரப்புகிறது: Kitty graphics, Sixel, அல்லது Unicode block elements</span></li>
+        <li><strong>WinForms</strong><span>Windows-க்கு மட்டுமான இடம்பெயர்த்தல் பாலம்: ஏற்கனவே உள்ள WinForms பயன்பாட்டில் உட்பொதித்து, படிப்படியாக port செய்யுங்கள்</span></li>
+        <li><strong>WPF</strong><span>Windows-க்கு மட்டுமான இடம்பெயர்த்தல் பாலம், அதே வடிவம், WPF பயன்பாடுகளுக்கு</span></li>
+        <li><strong>Headless</strong><span>சோதனைகள் / CI-க்கான திரைக்கு வெளியே வரைதல்</span></li>
+      </ul>
+    </div>
   </div>
 </section>
+
+{% include home-themes.html %}
 
 <section class="msf-section">
   <div class="msf-section__inner">
     <div class="msf-section__eyebrow">ஒரு படிவம் நீங்கள் எதிர்பார்ப்பது போலவே இருக்கும்</div>
     <h2 class="msf-section__title">Program.cs, மாற்றமின்றி.</h2>
-    <div class="msf-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+    <div class="msf-grid msf-grid--code">
       <div class="msf-code-block">
         <div class="msf-code-block__header">
           <span>MainForm.cs</span>
@@ -193,6 +201,7 @@ public class MainForm : Form
       முழுக் கட்டுப்பாட்டுக் காட்சியகம், நேரடியாக இயங்கும் CSS Theme Studio, இருதிசை WinForms interop, மற்றும்
       ஹோஸ்ட் Avalonia, Uno, GTK 4, WinForms பயன்பாடுகளினுள் உட்பொதிக்கப்பட்ட Majorsilence.Forms.
     </p>
+    {% include home-apps.html %}
     <div class="msf-hero__actions">
       <a class="msf-btn msf-btn--primary" href="{{ '/ta/samples/' | relative_url }}">மாதிரிகளைப் பாருங்கள்</a>
       <a class="msf-btn msf-btn--secondary" href="{{ '/ta/backends/' | relative_url }}">தளப் பின்தளங்கள்</a>
@@ -253,3 +262,5 @@ public class MainForm : Form
     {% endfor %}
   </div>
 </section>
+
+{% include home-cta.html %}
