@@ -125,7 +125,7 @@ footer_links:
         url: /feed.xml
 
 home:
-  hero_alt: "Un tableau de bord réalisé avec Majorsilence.Forms : tuiles d'indicateurs, entonnoir, treemap, jauge radiale et graphique à barres."
+  hero_alt: "Le concepteur de rapports Majorsilence Reporting, réalisé avec Majorsilence.Forms : ruban, onglets de documents, rapport sur la surface de conception et panneau des propriétés."
   hero_caption: "Un vrai formulaire, rendu par le framework lui-même — tiré de"
   charts_eyebrow: "graphiques et tableaux de bord"
   charts_title: "Des graphiques intégrés, pas rapportés."

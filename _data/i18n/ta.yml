@@ -124,7 +124,7 @@ footer_links:
         url: /feed.xml
 
 home:
-  hero_alt: "Majorsilence.Forms கொண்டு உருவாக்கிய dashboard: KPI tiles, funnel, treemap, radial gauge மற்றும் bar chart."
+  hero_alt: "Majorsilence.Forms கொண்டு உருவாக்கிய Majorsilence Reporting designer: ribbon, document tabs, design surface-இல் ஒரு report மற்றும் properties panel."
   hero_caption: "Framework தானே வரைந்த உண்மையான படிவம் — மூலம்:"
   charts_eyebrow: "charts மற்றும் dashboards"
   charts_title: "Charts உள்ளேயே உள்ளன, பின்னர் ஒட்டப்பட்டவை அல்ல."

@@ -129,7 +129,7 @@ footer_links:
         url: /feed.xml
 
 home:
-  hero_alt: "A dashboard built with Majorsilence.Forms: KPI tiles, a funnel, a treemap, a radial gauge and a bar chart."
+  hero_alt: "The Majorsilence Reporting designer, built with Majorsilence.Forms: a ribbon, document tabs, a report on the design surface and a properties panel."
   hero_caption: "A real form, rendered by the framework itself — from"
   charts_eyebrow: "charts and dashboards"
   charts_title: "Charts built in, not bolted on."

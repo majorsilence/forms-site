@@ -1,5 +1,5 @@
 {%- comment -%} A framework screenshot in both site themes; CSS shows the one that matches. {%- endcomment -%}
 <div class="msf-shot" data-zoom>
-  <img class="only-light" src="{{ '/assets/img/shots/' | append: include.name | append: '-light.webp' | relative_url }}" alt="{{ include.alt }}" width="1920" height="1360" loading="lazy">
-  <img class="only-dark" src="{{ '/assets/img/shots/' | append: include.name | append: '-dark.webp' | relative_url }}" alt="{{ include.alt }}" width="1920" height="1360" loading="lazy">
+  <img class="only-light" src="{{ '/assets/img/shots/' | append: include.name | append: '-light.webp' | relative_url }}" alt="{{ include.alt }}" width="{{ include.width | default: 1920 }}" height="{{ include.height | default: 1360 }}" loading="lazy">
+  <img class="only-dark" src="{{ '/assets/img/shots/' | append: include.name | append: '-dark.webp' | relative_url }}" alt="{{ include.alt }}" width="{{ include.width | default: 1920 }}" height="{{ include.height | default: 1360 }}" loading="lazy">
 </div>

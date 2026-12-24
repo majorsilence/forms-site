@@ -124,7 +124,7 @@ footer_links:
         url: /feed.xml
 
 home:
-  hero_alt: "Majorsilence.Forms වලින් හැදූ dashboard එකක්: KPI tiles, funnel එකක්, treemap එකක්, radial gauge එකක් සහ bar chart එකක්."
+  hero_alt: "Majorsilence.Forms වලින් හැදූ Majorsilence Reporting designer එක: ribbon එකක්, document tabs, design surface එකේ report එකක් සහ properties panel එකක්."
   hero_caption: "Framework එකම render කළ සැබෑ form එකක් — ගත්තේ"
   charts_eyebrow: "charts සහ dashboards"
   charts_title: "Charts අමතරව එකතු කළ දෙයක් නොව, ඇතුළතම ඇත."

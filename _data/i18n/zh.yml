@@ -124,7 +124,7 @@ footer_links:
         url: /feed.xml
 
 home:
-  hero_alt: "用 Majorsilence.Forms 构建的仪表板：指标卡、漏斗图、矩形树图、仪表盘和条形图。"
+  hero_alt: "用 Majorsilence.Forms 构建的 Majorsilence Reporting 报表设计器：功能区、文档选项卡、设计画布上的报表和属性面板。"
   hero_caption: "这是由框架本身渲染的真实窗体，出自"
   charts_eyebrow: "图表与仪表板"
   charts_title: "图表是内置的，不是外挂的。"

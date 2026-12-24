@@ -55,11 +55,14 @@ switcher and hreflang tags. Remove it from the "Translations" section of `llms.t
 
 ## Screenshots (`assets/img/shots/`)
 
-Rendered by the framework's Headless backend (from Majorsilence.Forms commit `b53ab232`), then converted
+The home page hero (`reporting-designer-light`/`-dark`, 1440x900) is shared with the post about the
+[Reporting ribbon interface](https://github.com/majorsilence/Reporting/pull/772).
+
+The rest are rendered by the framework's Headless backend (from Majorsilence.Forms commit `b53ab232`), then converted
 to WebP. In that repo, with `MF_HEADLESS_SCALE=2`:
 
-- `dashboard`, `categories`, `numbers`, `ranges`, `spread`, `live`: `dotnet run --project samples/Charts --
-  [--dark] --render-headless out.png --page N`, with N = 4, 1, 2, 3, 5 and 7. Each has a `-light` and `-dark` copy.
+- `categories`, `numbers`, `ranges`, `spread`, `live`: `dotnet run --project samples/Charts --
+  [--dark] --render-headless out.png --page N`, with N = 1, 2, 3, 5 and 7. Each has a `-light` and `-dark` copy.
 - `theme-*`: `dotnet run --project samples/ThemeStudio -- --render-headless out.png samples/ThemeStudio/Themes/<name>.css`.
 
 The `home:` strings in the Sinhala and Tamil data files (screenshot sections, call to action) are new and
