@@ -60,19 +60,25 @@ jobs:
           dotnet-version: 10.0.x
 
       # Not preinstalled on GitHub-hosted runners, and required for `dotnet publish` to
-      # run the wasm-tools pipeline at all.
-      - name: Install wasm-tools workload
-        run: dotnet workload install wasm-tools
+      # run the wasm-tools pipeline at all. Both ids: the runner image also ships SDK 11,
+      # which wins over 10.0.x, and its plain `wasm-tools` brings only the net11 packs.
+      # Gallery.Wasm targets net10.0-browser, which needs `wasm-tools-net10`.
+      - name: Install wasm-tools workloads
+        run: dotnet workload install wasm-tools wasm-tools-net10
 
       # CompressionEnabled=false drops the .br/.gz copies of every _framework asset.
       # GitHub Pages does its own compression at the edge and will not content-negotiate
       # pre-compressed files, so those copies are pure artifact weight (~40% of the
       # published output).
+      # WasmBuildNative=true turns a missing workload into an error. Without it the publish
+      # succeeds with only a warning, libSkiaSharp is not linked in, and the deployed
+      # gallery never gets past its loading screen.
       - name: Publish Gallery.Wasm
         run: >-
           dotnet publish forms/samples/Gallery.Wasm/Gallery.Wasm.csproj
           --configuration Release
           -p:CompressionEnabled=false
+          -p:WasmBuildNative=true
           -o wasm-publish
 
       # index.html/main.js reference everything relatively (./app.css, ./_framework/...),
